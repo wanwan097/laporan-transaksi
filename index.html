@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Premium Laporan Toko</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="laporan-container">
+        <div class="aura-glow-1"></div>
+        <div class="aura-glow-2"></div>
+
+        <h1 class="judul-laporan">
+            <span class="ikon-tren">📈</span> DATA REKAP NOTA & OMZET BULANAN
+        </h1>
+        
+        <div class="grid-dashboard">
+            <div class="kartu-info kartu-nota">
+                <h3>Total Nota Masuk</h3>
+                <p id="total-pembeli">0 Nota</p>
+            </div>
+            <div class="kartu-info kartu-omzet">
+                <h3>Omzet Pendapatan</h3>
+                <p id="total-omzet">Rp 0</p>
+            </div>
+            <div class="kartu-info kartu-untung">
+                <h3>Profit Bersih (30%)</h3>
+                <p id="total-untung">Rp 0</p>
+            </div>
+        </div>
+
+        <div class="blok-tabel">
+            <div class="header-tabel-grup">
+                <h2>Daftar Salinan Struk Sukses Terbayar</h2>
+                <button onclick="hapusSemuaRiwayat()" class="tombol-hapus-premium">
+                    🗑️ Kosongkan Brankas
+                </button>
+            </div>
+            
+            <div class="wrapper-tabel">
+                <table class="tabel-transaksi">
+                    <thead>
+                        <tr>
+                            <th>Jam/Waktu</th>
+                            <th>No. Struk (ID)</th>
+                            <th>Rincian Produk Belanjaan</th>
+                            <th>Total Bayar</th>
+                            <th style="text-align: center;">Aksi</th> </tr>
+                    </thead>
+                    <tbody id="baris-transaksi">
+                        <tr>
+                            <td colspan="5" style="text-align: center; color: #9ca3af; font-style: italic;">Belum ada data struk yang masuk...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
